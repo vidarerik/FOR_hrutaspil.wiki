@@ -1,2 +1,1 @@
-
-dagbók
+25.04.2017 þriðjudagur byrjaður að kóða hrútspil aðeins smá byrjunar stig
