@@ -1,1 +1,3 @@
 # HÖFUNDUR VIÐAR ERIK VIÐARSSON
+
+Hrútspil virkar það er hægt að vinna og tapa fá stig. Spilin eru 52 og eru deilt á móti player og tölvu semsagt 26 það sem er á borði  er ekki talið með sem spil í stokk. Það virkar allt saman að fá spil og missa spil einnig jafntefli þar sem spilin fara þá í jackpot eða geymslu og sa sem vinnur fær þau spil. Eina sem er ekki fullyrt er að það tölvan er þannig séð alltaf að gera hún velur gildi og player þarf að velja sama gildi. Það sem tölvan velur er algjörlega random.
